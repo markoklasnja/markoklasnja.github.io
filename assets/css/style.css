@@ -193,7 +193,8 @@ h4 {
   align-items: start; }
 
 .profile-header .masthead {
-  margin: 0; }
+  margin: 8px 0 0;
+  font-size: 0.90625rem; }
 
 .portrait-menu {
   position: relative;
@@ -290,9 +291,6 @@ h4 {
 
   .portrait-menu {
     width: min(100%, 15em); }
-
-  .profile-header .text_small {
-    font-size: 0.8375rem; }
 
   .profile-links a {
     min-width: 44px;
