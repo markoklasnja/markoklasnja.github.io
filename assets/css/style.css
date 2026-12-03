@@ -44,7 +44,7 @@ img {
   padding: 0 1em; }
 
 header {
-  margin-bottom: 1.75em;
+  margin-bottom: 1.25em;
 }
 
 .masthead {
@@ -188,13 +188,13 @@ h4 {
 /* Shared portrait and navigation for desktop and mobile. */
 .profile-header {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 14em;
+  grid-template-columns: minmax(0, 1fr) 12em;
   gap: 1.5em;
   align-items: start; }
 
 .profile-header .masthead {
   margin: 8px 0 0;
-  font-size: 0.90625rem; }
+  font-size: 0.875rem; }
 
 .portrait-menu {
   position: relative;
@@ -215,8 +215,8 @@ h4 {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 44px;
-  height: 44px;
+  width: 36px;
+  height: 36px;
   box-sizing: border-box;
   list-style: none;
   cursor: pointer;
@@ -232,8 +232,8 @@ h4 {
 .menu-bars {
   display: flex;
   flex-direction: column;
-  gap: 5px;
-  width: 20px; }
+  gap: 4px;
+  width: 18px; }
 
 .menu-bars span {
   display: block;
@@ -242,20 +242,20 @@ h4 {
   background: currentColor; }
 
 .site-menu[open] .menu-bars span:first-child {
-  transform: translateY(7px) rotate(45deg); }
+  transform: translateY(6px) rotate(45deg); }
 
 .site-menu[open] .menu-bars span:nth-child(2) {
   visibility: hidden; }
 
 .site-menu[open] .menu-bars span:last-child {
-  transform: translateY(-7px) rotate(-45deg); }
+  transform: translateY(-6px) rotate(-45deg); }
 
 .site-menu nav {
   position: absolute;
   inset: 0;
   z-index: 1;
   box-sizing: border-box;
-  padding: 60px 8px 8px;
+  padding: 48px 8px 8px;
   background: rgba(255, 255, 255, 0.97);
   border: 1px solid #ddd;
   border-radius: 3px;
@@ -269,7 +269,7 @@ h4 {
 .site-menu a {
   display: flex;
   align-items: center;
-  min-height: 44px;
+  min-height: 40px;
   box-sizing: border-box;
   padding: 8px 12px;
   border: none;
@@ -287,10 +287,20 @@ h4 {
 @media (max-width: 540px) {
   .profile-header {
     grid-template-columns: minmax(0, 1fr);
-    gap: 1.25em; }
+    gap: 1em; }
 
   .portrait-menu {
-    width: min(100%, 15em); }
+    width: min(100%, 13em); }
+
+  .site-menu summary {
+    width: 40px;
+    height: 40px; }
+
+  .site-menu nav {
+    padding-top: 52px; }
+
+  .site-menu a {
+    min-height: 44px; }
 
   .profile-links a {
     min-width: 44px;
