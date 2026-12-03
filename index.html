@@ -10,8 +10,9 @@
 
 
   <link rel='stylesheet' href='assets/css/normalize.css'>
-  <link rel='stylesheet' href='assets/css/style.css?v=20261203-icons'>
+  <link rel='stylesheet' href='assets/css/style.css?v=20261203-menu'>
   <script src='assets/js/jquery-1.8.3.min.js'></script>
+  <script src="assets/js/navigation.js" defer></script>
 
   <link href="assets/favicon.ico" rel="shortcut icon">
   <link href="assets/apple-touch-icon.png" rel="apple-touch-icon">
@@ -24,8 +25,7 @@
 
   <header>
 
-    <div class="wrapper">
-	<img src="assets/img/portrait.jpg">
+    <div class="wrapper profile-header">
 	<p class="masthead text_small">Marko Klašnja ("Klashnya")<br />
 Provost's Distinguished Associate Professor<br />
 School of Foreign Service and Government Department<br />
@@ -37,20 +37,25 @@ Georgetown University<br />
   <a href="https://www.researchgate.net/profile/Marko-Klasnja" aria-label="ResearchGate" title="ResearchGate"><img src="assets/icons/researchgate.svg" alt="" width="20" height="20"></a>
 </span>
   </p>
+    <div class="portrait-menu">
+      <img class="portrait" src="assets/img/portrait.jpg" alt="Marko Klašnja">
+      <details class="site-menu">
+        <summary aria-label="Navigation menu" title="Navigation menu">
+          <span class="menu-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        </summary>
+        <nav aria-label="Main navigation">
+          <ul>
+            <li><a href="https://www.dropbox.com/scl/fi/55y4hbvsdc5m6z0klq5h5/MarkoKlasnjaCV.pdf?rlkey=51un2ar5f1lqpy89vbbib1sjl&amp;dl=0">CV</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="teaching.html">Teaching</a></li>
+          </ul>
+        </nav>
+      </details>
+    </div>
 </div>
 
 
-<nav class="wrapper main-nav cf">
 
-
-  <ul>
-    <li class="h1 nav-item current"><a href="#">Home</a></li>
-    <li class="h1 nav-item"><a href="https://www.dropbox.com/scl/fi/55y4hbvsdc5m6z0klq5h5/MarkoKlasnjaCV.pdf?rlkey=51un2ar5f1lqpy89vbbib1sjl&amp;dl=0">CV</a></li>
-	<li class="h1 nav-item"><a href="research.html">Research</a></li>
-	<li class="h1 nav-item"><a href="teaching.html">Teaching</a></li>
-  </ul>
-
-</nav>
 
 </header>
 
